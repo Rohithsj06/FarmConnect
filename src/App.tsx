@@ -12,6 +12,11 @@ import { FarmersPage } from '@/pages/FarmersPage';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContactPage } from '@/pages/ContactPage';
 import { HelpPage } from '@/pages/HelpPage';
+import { MarketPricesPage } from '@/pages/MarketPricesPage';
+import { WeatherPage } from '@/pages/WeatherPage';
+import { GovtSchemesPage } from '@/pages/GovtSchemesPage';
+import { CropCalendarPage } from '@/pages/CropCalendarPage';
+import { FavouritesPage } from '@/pages/FavouritesPage';
 import { LoginPage } from '@/pages/LoginPage';
 import { RegisterPage } from '@/pages/RegisterPage';
 import { FarmerDashboard } from '@/pages/FarmerDashboard';
@@ -71,6 +76,21 @@ function Routes() {
 
     case '/help':
       return <HelpPage />;
+
+    case '/market-prices':
+      return <MarketPricesPage />;
+
+    case '/weather':
+      return <WeatherPage />;
+
+    case '/govt-schemes':
+      return <GovtSchemesPage />;
+
+    case '/crop-calendar':
+      return <CropCalendarPage />;
+
+    case '/favourites':
+      return <FavouritesPage />;
 
     case '/login':
       return profile ? renderDashboard() : <LoginPage />;
