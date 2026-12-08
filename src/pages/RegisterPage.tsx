@@ -87,9 +87,7 @@ export function RegisterPage() {
         <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-8">
 
           <div className="flex flex-col items-center text-center mb-6">
-            <span className="flex items-center justify-center w-12 h-12 rounded-2xl bg-green-600 text-white mb-3">
-              <Sprout size={24} />
-            </span>
+            <img src="/logo.png" alt="FarmConnect" className="w-12 h-12 rounded-2xl object-cover mb-3 shadow-sm" />
 
             <h1 className="text-2xl font-bold text-gray-900">
               {t('auth.register.title')}

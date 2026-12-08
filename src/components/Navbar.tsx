@@ -101,9 +101,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-            <span className="flex items-center justify-center w-9 h-9 rounded-xl bg-green-600 text-white shadow-sm">
-              <Sprout size={20} />
-            </span>
+            <img src="/logo.png" alt="FarmConnect" className="w-9 h-9 rounded-xl object-cover shadow-sm" />
             <span className="leading-tight">
               <span className="block font-bold text-gray-900">FarmConnect</span>
               <span className="block text-[10px] uppercase tracking-wide text-gray-500">{t('brand.tagline')}</span>

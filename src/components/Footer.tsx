@@ -1,5 +1,5 @@
 import { Link } from '@/lib/router';
-import { Sprout, Mail, MapPin, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { useApp } from '@/lib/AppContext';
 
 export function Footer() {
@@ -10,9 +10,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid gap-8 md:grid-cols-3">
         <div>
           <div className="flex items-center gap-2 mb-3">
-            <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-green-600 text-white">
-              <Sprout size={18} />
-            </span>
+            <img src="/logo.png" alt="FarmConnect" className="w-8 h-8 rounded-lg object-cover" />
             <span className="font-bold text-white text-lg">
               FarmConnect
             </span>
