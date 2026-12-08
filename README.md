@@ -1,1 +1,1 @@
-https://farmconnect-1-iota.vercel.app/
+https://farmconnect-66esss8gy-rohithrohithsj-8169.vercel.app/
